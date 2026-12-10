@@ -9,5 +9,15 @@
       "dia": 10000
     }
   ],
-  "coupons": []
+  "coupons": [
+    {
+      "hash": "4a405c0c0b68647cde4e5a2633b03f5ff016063cdca817e0ff5768ae545d4487",
+      "id": "cp_swordgod_1211",
+      "title": "쿠폰 보상",
+      "start": "2026-12-11",
+      "end": "2026-12-23",
+      "dia": 5000,
+      "weapon": "HIDDEN_RANDOM"
+    }
+  ]
 }
