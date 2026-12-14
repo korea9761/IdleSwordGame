@@ -1,16 +1,9 @@
 {
   "mails": [
     { "id": "tester_gift_1210", "title": "테스터 감사 선물", "body": "테스트에 참여해 주셔서 감사합니다", "start": "2026-12-10", "end": "2026-12-23", "dia": 10000 },
-    { "id": "test_sword_1213_wind",      "title": "테스트용 검 지급", "body": "속성별 1단계 검을 드려요 (테스트용)", "start": "2026-12-13", "end": "2026-12-23", "weapon": "녹슨 바람의 검" },
-    { "id": "test_sword_1213_earth",     "title": "테스트용 검 지급", "body": "속성별 1단계 검을 드려요 (테스트용)", "start": "2026-12-13", "end": "2026-12-23", "weapon": "흙 묻은 검" },
-    { "id": "test_sword_1213_fire",      "title": "테스트용 검 지급", "body": "속성별 1단계 검을 드려요 (테스트용)", "start": "2026-12-13", "end": "2026-12-23", "weapon": "그을린 철검" },
-    { "id": "test_sword_1213_ice",       "title": "테스트용 검 지급", "body": "속성별 1단계 검을 드려요 (테스트용)", "start": "2026-12-13", "end": "2026-12-23", "weapon": "차가운 철검" },
-    { "id": "test_sword_1213_lightning", "title": "테스트용 검 지급", "body": "속성별 1단계 검을 드려요 (테스트용)", "start": "2026-12-13", "end": "2026-12-23", "weapon": "정전기의 검" },
-    { "id": "test_sword_1213_dark",      "title": "테스트용 검 지급", "body": "속성별 1단계 검을 드려요 (테스트용)", "start": "2026-12-13", "end": "2026-12-23", "weapon": "뼈의 검" },
-    { "id": "test_sword_1213_blossom",   "title": "테스트용 검 지급", "body": "속성별 1단계 검을 드려요 (테스트용)", "start": "2026-12-13", "end": "2026-12-23", "weapon": "분홍빛 철검" },
-    { "id": "test_sword_1213_light",     "title": "테스트용 검 지급", "body": "속성별 1단계 검을 드려요 (테스트용)", "start": "2026-12-13", "end": "2026-12-23", "weapon": "빛바랜 철검" }
+    { "id": "tester_reddia_1214", "title": "테스터 감사 선물", "body": "레드 다이아 상품도 마음껏 확인해 주세요 (테스트용)", "start": "2026-12-14", "end": "2026-12-23", "redDia": 10000 }
   ],
-  "coupons": [
-    { "hash": "4a405c0c0b68647cde4e5a2633b03f5ff016063cdca817e0ff5768ae545d4487", "id": "cp_swordgod_1211", "title": "쿠폰 보상", "start": "2026-12-11", "end": "2026-12-23", "dia": 5000, "weapon": "HIDDEN_RANDOM" }
+  "coupons": 
+  [
   ]
 }
